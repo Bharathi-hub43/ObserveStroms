@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Let's Observe Storms</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-left">
+            <img src="assests/Logo.png" alt="Logo" class="header-logo">
+            <span class="header-title">Let’s Observe Storms</span>
+            <span class="line"></span>
+            <span class="header-page" id="pageTitle">
+            Unit Introduction
+            </span>
+        </div>
+    </header>
+
+    <!-- Cover Image -->
+     
+<div class="slider" id="slider">
+
+     <!-- Page 1 -->
+    <div class=" page cover-image">
+        <img src="assests/coverimage.png" alt="cover-image">
+
+        <!-- Right Arrow -->
+        <div class="arrow-btn" onclick="nextPage()">
+            <span class="Arrow"></span>
+        </div>
+    </div>
+
+    <!-- Page-2 -->
+
+    <section class="page page-two">
+
+    <!-- LEFT ARROW -->
+    <div class="arrow-btn left" onclick="prevPage()">
+        <span class="Arrow left-arrow"></span>
+    </div>
+
+    <!-- RIGHT ARROW -->
+    <div class="arrow-btn" onclick="nextPage()">
+        <span class="Arrow"></span>
+    </div>
+
+    <!-- PAGE CONTENT -->
+    <div class="page2-content">
+
+        <!-- BANNER -->
+        <div class="banner">
+            <span class="org"></span>
+            <span class="badge">ESSENTIAL QUESTION</span>
+        </div>
+            <h1>
+                What can we learn <br>
+                from observing <br>
+                <strong>storms?</strong>
+            </h1>
+    
+
+        <!-- IMAGE CARDS -->
+        <div class="cards">
+            <div class="card">
+                <img src="assests/card1.png">
+                <p>We experience changes in weather conditions every day.</p>
+            </div>
+
+            <div class="card">
+                <img src="assests/card2.png">
+                <p>Meteorology is the study of Earth’s atmosphere and weather patterns.</p>
+            </div>
+
+            <div class="card">
+                <img src="assests/card3.png">
+                <p>By observing and studying weather, we can predict and prepare for severe storms.</p>
+            </div>
+        </div>
+
+        <!-- LOWER SECTION -->
+        <div class="accordion-grid">
+
+            <!-- LEFT COLUMN -->
+            <div class="accordion-column">
+                <details>
+                    <summary>Knowledge Terms</summary>
+                </details>
+
+                <details>
+                    <summary>Vocabulary Terms</summary>
+                </details>
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="accordion-column wide">
+                <details>
+                    <summary>Write what you already know about the Essential Question.</summary>
+                </details>
+
+                <details>
+                    <summary>Write down some questions you have.</summary>
+                </details>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- page3 -->
+
+<section class="page">
+
+        <div class="arrow-btn left" onclick="prevPage()">
+            <span class="Arrow left-arrow"></span>
+        </div>
+
+        <div class="arrow-btn" onclick="nextPage()">
+            <span class="Arrow"></span>
+        </div>
+
+         <div class="page3-content">
+
+        <!-- Heading -->
+        <div class="page3-header">
+            <span class="page3-tag">INDEPENDENT READING</span>
+            <h1>Choose a Topic!</h1>
+        </div>
+
+        <!-- Topics Grid -->
+        <div class="topics-grid">
+
+            <!-- Topic 1 -->
+            <div class="topic-card">
+                <label class="topic-title">
+                    <input type="checkbox">
+                    <span>Surviving Storms:<br>Firsthand Accounts</span>
+                </label>
+
+                <img src="assests/card1-3.png" alt="Surviving Storms">
+
+                <p class="topic-desc">
+                    What is it like living through a severe tornado?
+                </p>
+
+                <div class="cover-row">
+                    <div class="cover-box">COVER</div>
+                    <div class="cover-box">COVER</div>
+                </div>
+            </div>
+
+            <!-- Topic 2 -->
+            <div class="topic-card">
+                <label class="topic-title">
+                    <input type="checkbox">
+                    <span>Big Storms<br>Throughout History</span>
+                </label>
+
+                <img src="assests/card2-3.png" alt="Big Storms">
+
+                <p class="topic-desc">
+                    What were the worst tornadoes, hurricanes, and blizzards of all time?
+                </p>
+
+                <div class="cover-row">
+                    <div class="cover-box">COVER</div>
+                    <div class="cover-box">COVER</div>
+                </div>
+            </div>
+
+            <!-- Topic 3 -->
+            <div class="topic-card">
+                <label class="topic-title">
+                    <input type="checkbox">
+                    <span>Storm Chasers</span>
+                </label>
+
+                <img src="assests/card3-3.png" alt="Storm Chasers">
+
+                <p class="topic-desc">
+                    What is it like to drive into the eye of a storm?
+                </p>
+
+                <div class="cover-row">
+                    <div class="cover-box">COVER</div>
+                    <div class="cover-box">COVER</div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- page4 -->
+
+<!-- Page 4 : Read -->
+<section class="page page-four">
+
+    <!-- LEFT ARROW -->
+    <div class="arrow-btn left" onclick="prevPage()">
+        <span class="Arrow left-arrow"></span>
+    </div>
+
+    <!-- RIGHT ARROW -->
+    <div class="arrow-btn" onclick="nextPage()">
+        <span class="Arrow"></span>
+    </div>
+
+    <div class="page4-content">
+
+        <span class="section-tag">INDEPENDENT READING</span>
+        <h1 class="page-heading">Read each day and record facts you’ve learned.</h1>
+
+        <div class="table-wrapper">
+            <div class="table-header">
+                <div>My Reading</div>
+                <div>My Fascinating Facts</div>
+            </div>
+
+            <div class="table-row"></div>
+            <div class="table-row"></div>
+            <div class="table-row"></div>
+        </div>
+
+        <div class="table-actions">
+            <button class="btn add">＋ Add</button>
+            <button class="btn remove">－ Remove</button>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- page5 -->
+
+<!-- Page 5 : Share and Learn -->
+<section class="page page-five">
+
+    <!-- LEFT ARROW -->
+    <div class="arrow-btn left" onclick="prevPage()">
+        <span class="Arrow left-arrow"></span>
+    </div>
+
+    <!-- RIGHT ARROW -->
+    <div class="arrow-btn" onclick="nextPage()">
+        <span class="Arrow"></span>
+    </div>
+
+    <div class="page5-content">
+
+        <span class="section-tag">INDEPENDENT READING</span>
+        <h1 class="page-heading">Record what you have learned from others.</h1>
+
+        <div class="table-wrapper three-col">
+
+            <div class="table-header three">
+                <div>Surviving Storms:<br>Firsthand Accounts</div>
+                <div>Big Storms Throughout History</div>
+                <div>Storm Chasers</div>
+            </div>
+
+            <div class="table-row three"></div>
+            <div class="table-row three"></div>
+            <div class="table-row three"></div>
+
+        </div>
+
+        <div class="table-actions">
+            <button class="btn add">＋ Add</button>
+            <button class="btn remove">－ Remove</button>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- page6 -->
+    <section class="page">
+
+        <div class="arrow-btn left" onclick="prevPage()">
+            <span class="Arrow left-arrow"></span>
+        </div>
+
+        <div class="arrow-btn" onclick="nextPage()">
+            <span class="Arrow"></span>
+        </div>
+
+</section>
+
+<!-- page7 -->
+    <section class="page">
+
+        <div class="arrow-btn left" onclick="prevPage()">
+            <span class="Arrow left-arrow"></span>
+        </div>
+
+        <div class="arrow-btn" onclick="nextPage()">
+            <span class="Arrow"></span>
+        </div>
+
+</section>
+
+<!-- page8 -->
+<section class="page">
+
+        <div class="arrow-btn left" onclick="prevPage()">
+            <span class="Arrow left-arrow"></span>
+        </div>
+
+        <div class="arrow-btn" onclick="nextPage()">
+            <span class="Arrow"></span>
+        </div>
+
+</div>
+</section>
+
+<script src="script.js"> </script>
+</body>
+</html>
+
