@@ -1,3 +1,20 @@
+@font-face {
+    font-family: "OPTIVagRound";
+    src: url("../fonts/OPTIVagRound-Bold.woff2") format("woff2"),
+         url("../fonts/OPTIVagRound-Bold.woff") format("woff");
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "VAGRoundedBEC";
+    src: url("../fonts/VAGRounded-BEC-Italic.woff2") format("woff2"),
+         url("../fonts/VAGRounded-BEC-Italic.woff") format("woff");
+    font-weight: 400;
+    font-style: italic;
+}
+
+
 * {
     margin: 0;
     padding: 0;
@@ -206,12 +223,14 @@ body{
 /* Banner */
 .banner {
     position: relative;
-    height: 240px;                
+    width: 100%;
+    height: 297px;                
     background: url("assests/unit1.png") center/cover no-repeat;
     padding: 28px 40px;
-    display: flex;
-    flex-direction: column;
+    display: flex; 
+    flex-direction: column; 
     justify-content: flex-start; 
+    padding-bottom: 90px;
 }
 
 
@@ -229,7 +248,29 @@ body{
     );
 }
 
-.org{
+.badge-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    z-index: 3;
+}
+
+.org {
+    width: 22px;
+    height: 12px;
+    background-color: #ff7a00;
+}
+
+.badge {
+    padding: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color:#ffffff;
+}
+
+/* .org{
     background-color: #ff7a00;
     width: 30px;
     height: 14px;
@@ -237,7 +278,7 @@ body{
 }
 .badge {
     display: inline-block;   /* prevents full-width bar */
-    width: fit-content;
+/*     width: fit-content;
     font-style: Bold;
     color: #fff;
     line-height: 23px;
@@ -247,9 +288,7 @@ body{
     letter-spacing: 5%;
     
 
-}
-
-
+}  */
 
 .banner h1,
 .badge {
@@ -261,21 +300,20 @@ body{
     position: relative;
     z-index: 2;
 
-    margin-top: 6px;
-    max-width: 480px;
+    margin-top: 10px;
+    max-width: 520px;
 
-    font-size: 32px;
-    font-weight: 600;
-    line-height: 1.15;
+    font-size: 34px;
+    font-weight: 500;
+    line-height: 1.18;
 
     color: #ffe28a;
 }
 
 .banner h1 strong {
     font-weight: 800;
-    color: #ffffff;
+    color:  #ffe28a;
 }
-
 
 .cards {
     margin-top: 26px; /* missing in your version */
@@ -291,6 +329,11 @@ body{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
+    max-width: 1100px;
+    margin:0 auto;
+    margin-top: -50px;
+    position: relative;
+    z-index: 3;
 }
 
 .card {
@@ -301,13 +344,15 @@ body{
 
 .card img {
     width: 100%;
-    height: 160px;
+    height: 180px;
     object-fit: cover;
 }
 
 .card p {
-    padding: 12px;
+    padding: 16px;
     font-size: 14px;
+    line-height: 1.4;
+    color: #333;
 }
 
 /* Accordions */
@@ -341,9 +386,9 @@ summary {
 }
 
 
-/* ===================== */
-/* PAGE 3 : CHOOSE TOPIC */
-/* ===================== */
+
+/* PAGE 3*/
+
 
 .page-three {
     background: #ffffff;
@@ -446,54 +491,114 @@ summary {
     }
 }
 
-/* ===================== */
-/* PAGE 4 : READ */
-/* ===================== */
+/* =========================
+   PAGE 4 – INDEPENDENT READING
+   ========================= */
 
 .page-four {
     background: #ffffff;
     padding: 30px 40px;
+    position: relative;
 }
 
+/* Center content */
 .page4-content {
-    max-width: 1100px;
+    max-width: 1120px;
     margin: 0 auto;
 }
 
+body {
+    font-family: "OPTIVagRound", Arial, sans-serif;
+}
+
+
+/* -------------------------
+   SECTION TAG
+------------------------- */
 .section-tag {
-    display: inline-block;
+    display: flex;
+    align-items: center;
+    gap: 8px;
     font-size: 13px;
     font-weight: 700;
+    font-family: "OPTIVagRoundBold", Arial, sans-serif;
     color: #1f4fd8;
+    margin-bottom: 6px;
+    letter-spacing: 0.5px;
+}
+.orange-bar {
+    width: 30px;
+    height: 14px;
+    background: #ff7a18;
+    border-radius: 0px;
+}
+
+/* -------------------------
+   PAGE HEADING
+------------------------- */
+.page-heading {
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    color: #1f3a8a;
+    margin-bottom: 16px;
+    line-height: 40px;
+    letter-spacing: 0%;
+    font-style: Bold;
+    
+}
+
+/* -------------------------
+   TABLE HEADINGS (OUTSIDE GRID)
+------------------------- */
+.table-headings {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     margin-bottom: 6px;
 }
 
-.page-heading {
-    font-size: 28px;
-    font-weight: 700;
-    color: #1f3a8a;
-    margin-bottom: 20px;
+.table-headings span {
+    font-style: VAG Rounded for BEC italic;
+    font-size: 24px;
+    color: #23408F;
+    line-height: 22px;
+    letter-spacing: 0%;
+    
+    padding-left: 12px;
+    font-weight: 400;
 }
 
+/* -------------------------
+   TABLE GRID
+------------------------- */
 .table-wrapper {
-    border: 1px solid #cfcfcf;
-}
-
-.table-header {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    background: #f7f7f7;
-    font-weight: 600;
-    padding: 12px;
+    border: 1px solid #d6d6d6;
+    border-radius: 4px;
+    overflow: hidden;
 }
 
 .table-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    height: 90px;
-    border-top: 1px solid #cfcfcf;
+    height: 110px;
+    border-bottom: 1px solid #d6d6d6;
 }
 
+.table-row:last-child {
+    border-bottom: none;
+}
+
+.table-row > div {
+    border-right: 1px solid #d6d6d6;
+}
+
+.table-row > div:last-child {
+    border-right: none;
+}
+
+/* -------------------------
+   BUTTONS
+------------------------- */
 .table-actions {
     margin-top: 12px;
     display: flex;
@@ -501,8 +606,12 @@ summary {
 }
 
 .btn {
-    padding: 8px 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 16px;
     border-radius: 6px;
+    font-size: 14px;
     font-weight: 600;
     border: none;
     cursor: pointer;
@@ -510,18 +619,43 @@ summary {
 
 .btn.add {
     background: #4f8df7;
-    color: #fff;
+    color: #ffffff;
 }
 
 .btn.remove {
     background: #e5e7eb;
-    color: #555;
+    color: #6b7280;
+}
+
+/* -------------------------
+   ARROWS (OPTIONAL)
+------------------------- */
+.arrow-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 42px;
+    height: 42px;
+    background: #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.arrow-btn.left {
+    left: 10px;
+}
+
+.arrow-btn:not(.left) {
+    right: 10px;
 }
 
 
-/* ===================== */
 /* PAGE 5 : SHARE & LEARN */
-/* ===================== */
+
 
 .page-five {
     background: #ffffff;
@@ -548,4 +682,82 @@ summary {
 .table-row.three {
     height: 90px;
     border-top: 1px solid #cfcfcf;
+}
+
+/* ===================== */
+/* PAGE 6 : BUILD FLUENCY */
+/* ===================== */
+
+.page-six {
+    background: #f1f4f9;
+    padding: 20px 0;
+}
+
+/* White boxed container */
+.page6-box {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow:
+        0 2px 6px rgba(0,0,0,0.08),
+        0 12px 24px rgba(0,0,0,0.06);
+    overflow: hidden;
+}
+
+/* Thin banner */
+.page6-banner {
+    height: 90px;
+    background: url("assests/fluency-banner.png") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 0 30px;
+}
+
+.page6-tag {
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffffff;
+    background: #ff7a00;
+    padding: 4px 10px;
+}
+
+/* Content area */
+.page6-content {
+    padding: 30px 40px 40px;
+}
+
+.page6-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1f3a8a;
+    margin-bottom: 20px;
+}
+
+/* Two-column layout */
+.page6-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+/* Reading text */
+.page6-text p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #222;
+    margin-bottom: 16px;
+}
+
+/* Image column */
+.page6-image img {
+    width: 100%;
+    border: 1px solid #d1d5db;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .page6-grid {
+        grid-template-columns: 1fr;
+    }
 }
