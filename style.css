@@ -270,26 +270,6 @@ body{
     color:#ffffff;
 }
 
-/* .org{
-    background-color: #ff7a00;
-    width: 30px;
-    height: 14px;
-    gap: 10px;
-}
-.badge {
-    display: inline-block;   /* prevents full-width bar */
-/*     width: fit-content;
-    font-style: Bold;
-    color: #fff;
-    line-height: 23px;
-    font-size: 15px;
-    font-weight: 700;
-    padding: 4px 10px;
-    letter-spacing: 5%;
-    
-
-}  */
-
 .banner h1,
 .badge {
     position: relative;
@@ -491,167 +471,125 @@ summary {
     }
 }
 
-/* =========================
-   PAGE 4 – INDEPENDENT READING
-   ========================= */
+/* ===================== */
+/* PAGE 4 : READ */
+/* ===================== */
+/* ===================== */
+/* PAGE 4 */
+/* ===================== */
 
 .page-four {
-    background: #ffffff;
-    padding: 30px 40px;
-    position: relative;
+    background: #f3f6fb;
+    padding: 24px;
 }
 
-/* Center content */
+/* CARD */
 .page4-content {
-    max-width: 1120px;
+    width: 1194px;                /* Figma exact */
     margin: 0 auto;
+    background: #ffffff;
+    padding: 28px 20px 24px;
+    border-radius: 4px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
 }
 
-body {
-    font-family: "OPTIVagRound", Arial, sans-serif;
-}
-
-
-/* -------------------------
-   SECTION TAG
-------------------------- */
+/* SECTION TAG */
 .section-tag {
     display: flex;
     align-items: center;
     gap: 8px;
     font-size: 13px;
     font-weight: 700;
-    font-family: "OPTIVagRoundBold", Arial, sans-serif;
     color: #1f4fd8;
-    margin-bottom: 6px;
-    letter-spacing: 0.5px;
-}
-.orange-bar {
-    width: 30px;
-    height: 14px;
-    background: #ff7a18;
-    border-radius: 0px;
+    margin-bottom: 10px;
 }
 
-/* -------------------------
-   PAGE HEADING
-------------------------- */
+.orange-bar {
+    width: 22px;
+    height: 12px;
+    background: #ff7a00;
+    flex-shrink: 0;
+}
+
+
+/* HEADING */
 .page-heading {
-    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
     font-size: 36px;
     font-weight: 700;
-    color: #1f3a8a;
-    margin-bottom: 16px;
     line-height: 40px;
-    letter-spacing: 0%;
-    font-style: Bold;
-    
+    color: #1f3a8a;
+    margin-bottom: 20px;
 }
 
-/* -------------------------
-   TABLE HEADINGS (OUTSIDE GRID)
-------------------------- */
-.table-headings {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    margin-bottom: 6px;
-}
+/* ===================== */
+/* TABLE */
+/* ===================== */
 
-.table-headings span {
-    font-style: VAG Rounded for BEC italic;
-    font-size: 24px;
-    color: #23408F;
-    line-height: 22px;
-    letter-spacing: 0%;
-    
-    padding-left: 12px;
-    font-weight: 400;
-}
-
-/* -------------------------
-   TABLE GRID
-------------------------- */
 .table-wrapper {
-    border: 1px solid #d6d6d6;
+    width: 960px;                 /* EXACT */
+    border: 1px solid #d9d9d9;
     border-radius: 4px;
     overflow: hidden;
 }
 
+/* HEADER TEXT ONLY */
+.table-header {
+    display: grid;
+    grid-template-columns: 316px 644px;
+    padding-bottom: 6px;
+}
+
+.table-header div {
+    font-size: 22px;
+    font-style: italic;
+    font-weight: 400;
+    color: #23408F;
+}
+
+/* ROWS */
 .table-row {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    height: 110px;
-    border-bottom: 1px solid #d6d6d6;
+    grid-template-columns: 316px 644px;
+    height: 113.33px;
+    border-top: 1px solid #d9d9d9;
 }
 
-.table-row:last-child {
-    border-bottom: none;
+.table-row > div:first-child {
+    border-right: 1px solid #d9d9d9;   /* CENTER LINE */
 }
 
-.table-row > div {
-    border-right: 1px solid #d6d6d6;
-}
+/* ===================== */
+/* BUTTONS */
+/* ===================== */
 
-.table-row > div:last-child {
-    border-right: none;
-}
-
-/* -------------------------
-   BUTTONS
-------------------------- */
 .table-actions {
-    margin-top: 12px;
+    margin-top: 0px;
     display: flex;
     gap: 10px;
 }
 
 .btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 7px 16px;
-    border-radius: 6px;
-    font-size: 14px;
+    height: 44px;
+    padding: 0 14px;
+    border-radius: 8px;
     font-weight: 600;
     border: none;
     cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
 }
 
 .btn.add {
-    background: #4f8df7;
+    background: #80B7FF;
     color: #ffffff;
 }
 
 .btn.remove {
-    background: #e5e7eb;
-    color: #6b7280;
+    background: rgba(128,183,255,0.2);
+    color: #23408F;
 }
 
-/* -------------------------
-   ARROWS (OPTIONAL)
-------------------------- */
-.arrow-btn {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 42px;
-    height: 42px;
-    background: #ffffff;
-    border-radius: 50%;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-}
-
-.arrow-btn.left {
-    left: 10px;
-}
-
-.arrow-btn:not(.left) {
-    right: 10px;
-}
 
 
 /* PAGE 5 : SHARE & LEARN */
@@ -684,17 +622,15 @@ body {
     border-top: 1px solid #cfcfcf;
 }
 
-/* ===================== */
-/* PAGE 6 : BUILD FLUENCY */
-/* ===================== */
 
-.page-six {
+/* PAGE 8 : BUILD FLUENCY */
+.page-eight {
     background: #f1f4f9;
     padding: 20px 0;
 }
 
 /* White boxed container */
-.page6-box {
+.page8-box {
     max-width: 1200px;
     margin: 0 auto;
     background: #ffffff;
@@ -706,7 +642,7 @@ body {
 }
 
 /* Thin banner */
-.page6-banner {
+.page8-banner {
     height: 90px;
     background: url("assests/fluency-banner.png") center/cover no-repeat;
     display: flex;
@@ -714,7 +650,7 @@ body {
     padding: 0 30px;
 }
 
-.page6-tag {
+.page8-tag {
     font-size: 13px;
     font-weight: 700;
     color: #ffffff;
@@ -723,11 +659,11 @@ body {
 }
 
 /* Content area */
-.page6-content {
+.page8-content {
     padding: 30px 40px 40px;
 }
 
-.page6-title {
+.page8-title {
     font-size: 28px;
     font-weight: 700;
     color: #1f3a8a;
@@ -735,14 +671,14 @@ body {
 }
 
 /* Two-column layout */
-.page6-grid {
+.page8-grid {
     display: grid;
     grid-template-columns: 2fr 1fr;
     gap: 30px;
 }
 
 /* Reading text */
-.page6-text p {
+.page8-text p {
     font-size: 15px;
     line-height: 1.6;
     color: #222;
@@ -750,7 +686,7 @@ body {
 }
 
 /* Image column */
-.page6-image img {
+.page8-image img {
     width: 100%;
     border: 1px solid #d1d5db;
 }
